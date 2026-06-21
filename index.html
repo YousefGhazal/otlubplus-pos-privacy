@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — OtlubPlus POS</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    line-height: 1.65;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 {
+    font-size: 1.8em;
+    margin-bottom: 0.2em;
+  }
+  h2 {
+    font-size: 1.25em;
+    margin-top: 2em;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 0.3em;
+  }
+  .meta {
+    color: #666;
+    font-size: 0.95em;
+    margin-bottom: 2em;
+  }
+  ul {
+    padding-left: 1.3em;
+  }
+  li {
+    margin-bottom: 0.4em;
+  }
+  a {
+    color: #0a66c2;
+  }
+  code {
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  footer {
+    margin-top: 3em;
+    padding-top: 1.5em;
+    border-top: 1px solid #e5e5e5;
+    color: #888;
+    font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — OtlubPlus POS</h1>
+<p class="meta">
+  Last updated: June 21, 2026<br>
+  Applies to: OtlubPlus POS (Android application, package <code>com.otlubplus.otlubplus_pos</code>)
+</p>
+
+<h2>Who we are</h2>
+<p>
+  OtlubPlus POS ("the app") is a point-of-sale application provided by
+  <strong>Otlub Plus for Trading and Technology</strong> ("we", "us") for use by staff of
+  stores operating on the Otlub Plus platform. The app is a business tool used by cashiers
+  and supervisors at a store counter; it is not intended for use by the general public.
+</p>
+
+<h2>What the app is</h2>
+<p>
+  The app connects to the Otlub Plus backend service at
+  <a href="https://dash.otlubplus.com">https://dash.otlubplus.com</a> to sign employees in
+  and to record and retrieve point-of-sale data (products, orders, customers, shifts) for
+  the store the employee belongs to.
+</p>
+
+<h2>Information we collect and process</h2>
+<p>The app processes the following data in order to function:</p>
+
+<p><strong>1. Employee / login information</strong></p>
+<ul>
+  <li>Employee number and password you enter to sign in.</li>
+  <li>These are sent to the Otlub Plus backend to authenticate you. An access token
+      returned by the server is stored on the device to keep you signed in.</li>
+</ul>
+
+<p><strong>2. Customer information (entered by staff)</strong></p>
+<ul>
+  <li>When you look up or create a customer at the register, the app processes the
+      customer's name and, if provided, phone number, email address, postal address,
+      and notes.</li>
+  <li>This information is entered by store staff to attach a customer to a sale and is
+      sent to the Otlub Plus backend.</li>
+</ul>
+
+<p><strong>3. Sales / transaction information</strong></p>
+<ul>
+  <li>Cart contents, prices, discounts, selected payment method(s) (cash, card, wallet,
+      split), amounts paid and change, dine-in table, and the resulting order and shift
+      records.</li>
+  <li>Used to complete sales, print receipts, and produce shift (Z) reports.</li>
+</ul>
+
+<p><strong>4. Device-local cached data (offline mode)</strong></p>
+<ul>
+  <li>The product catalogue, the active shift, printer settings, and any orders created
+      while the device is offline are stored locally on the device (using a local
+      database, Hive) so the register keeps working without internet. Locally queued
+      orders are uploaded to the Otlub Plus backend automatically when the connection
+      returns.</li>
+</ul>
+
+<p>
+  The app does <strong>not</strong> collect location data, contacts, photos, or device
+  identifiers for advertising. The app contains <strong>no advertising SDKs and no
+  third-party analytics or crash-reporting SDKs</strong>.
+</p>
+
+<h2>Permissions and why we use them</h2>
+<ul>
+  <li><strong>Internet / network state</strong> — to communicate with the Otlub Plus
+      backend and to detect connectivity for offline sync.</li>
+  <li><strong>Bluetooth (connect/scan; on older Android, also location for BLE
+      scanning)</strong> — used solely to discover and connect to a nearby thermal
+      receipt printer and send the receipt to it. Bluetooth is not used to collect your
+      location or to track you; the scan permission is declared with
+      <code>neverForLocation</code>.</li>
+</ul>
+
+<h2>How information is shared</h2>
+<ul>
+  <li>Data you enter or generate is sent to the Otlub Plus backend
+      (<a href="https://dash.otlubplus.com">dash.otlubplus.com</a>), which stores it as
+      part of your store's account on the Otlub Plus platform.</li>
+  <li>Customer and sales data are processed on behalf of the store operating the
+      register.</li>
+  <li>We do <strong>not</strong> sell your data, and we do <strong>not</strong> share it
+      with third parties for advertising. Data may be disclosed where required by law.</li>
+</ul>
+
+<h2>Where data is stored and retention</h2>
+<ul>
+  <li>Operational data is stored on the Otlub Plus backend servers for as long as the
+      store's account is active and as needed to operate the point-of-sale service.</li>
+  <li>Device-local cache (catalogue, settings, queued offline orders) remains on the
+      device until it is synced and/or the app's data is cleared or the app is
+      uninstalled.</li>
+  <li>For requests to access or delete data held in the backend, contact us using the
+      details below; backend data is controlled by Otlub Plus (the platform operator),
+      in coordination with the store operating the device.</li>
+</ul>
+
+<h2>Security</h2>
+<p>
+  Communication with the backend uses HTTPS. Authentication tokens and cached data are
+  stored within the app's private storage on the device. Protect the tablet with a
+  device lock and sign out when leaving the register.
+</p>
+
+<h2>Children</h2>
+<p>The app is a business tool and is not directed to children.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy. The "Last updated" date will reflect the latest version.</p>
+
+<h2>Contact</h2>
+<p>
+  Otlub Plus for Trading and Technology<br>
+  Email: <a href="mailto:otlubplus@gmail.com">otlubplus@gmail.com</a><br>
+  Website: <a href="https://otlubplus.com">https://otlubplus.com</a>
+</p>
+
+<footer>
+  &copy; 2026 Otlub Plus for Trading and Technology. All rights reserved.
+</footer>
+
+</body>
+</html>
